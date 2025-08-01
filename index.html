@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raj's Task 4 Website</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#todo">To-Do List</a></li>
+      <li><a href="#products">Product Listing</a></li>
+    </ul>
+  </nav>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h1>Welcome to My Portfolio</h1>
+    <p>Hello! I’m Raj Shah, a passionate and enthusiastic Frontend Developer who loves 
+creating modern, responsive, and user-friendly websites. With a strong foundation 
+in HTML, CSS, and JavaScript, I enjoy turning creative ideas into real-world digital 
+experiences. Over time, I constantly strive to learn the latest technologies, 
+improve my coding practices, and build projects that not only look great but also 
+deliver smooth performance. My goal is to become a full-stack developer and 
+contribute to impactful projects that solve real-world problems.</p>
+
+    <div class="projects">
+      <div class="project-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="https://www.wpbeginner.com/wp-content/uploads/2019/11/wordpressphotogalleryusingdefaultgalleryblock.jpg" alt="Image Gallery"/>
+          </div>
+          <div class="card-back">
+            <p>A responsive image gallery using HTML, CSS, and JS.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="https://media.istockphoto.com/id/531633071/vector/calculator.jpg?s=612x612&w=0&k=20&c=TrSndAw_fs5LVFqagmF16aqpKb7ZYzyMZ7bVL3QVyP8=" alt="Calculator"/>
+          </div>
+          <div class="card-back">
+            <p>Simple calculator with modern UI.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="https://dl.memuplay.com/new_market/img/com.shaiban.audioplayer.mplayer.icon.2024-12-13-01-01-11.png" alt="Music Player"/>
+          </div>
+          <div class="card-back">
+            <p>Custom music player with playlist and progress bar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact">
+      <hr class="section-divider">
+      <h2>Contact Me</h2>
+      <p>Email: rajshah@gmail.com</p>
+      <p>Phone: +91 9856324569</p>
+      <p>Telegram: @rajshah.official</p>
+    </div>
+  </section>
+
+  <!-- To-Do List Section -->
+  <section id="todo">
+    <hr class="section-divider">
+    <h2>My To-Do List</h2>
+    <div class="todo-container">
+      <input type="text" id="todo-input" placeholder="Add a new task"/>
+      <button onclick="addTodo()">Add</button>
+      <ul id="todo-list"></ul>
+    </div>
+  </section>
+
+  <!-- Product Listing Section -->
+  <section id="products">
+    <hr class="section-divider">
+    <h2>Product Listings</h2>
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="Search products..." onkeyup="filterProducts()"/>
+      <select id="sortSelect" onchange="sortProducts()">
+        <option value="default">Sort by</option>
+        <option value="asc">Price: Low to High</option>
+        <option value="desc">Price: High to Low</option>
+      </select>
+      <select id="categorySelect" onchange="filterProducts()">
+        <option value="all">All Categories</option>
+        <option value="audio">Audio</option>
+        <option value="accessories">Accessories</option>
+        <option value="wearables">Wearables</option>
+      </select>
+      <label for="priceRange">Price: 
+        <input type="range" id="priceRange" min="0" max="500" step="10" value="500" oninput="updatePrice()">
+        <span id="priceValue">500</span>
+      </label>
+    </div>
+    <div class="product-container" id="productContainer"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Raj Shah | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
